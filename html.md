@@ -21,8 +21,8 @@
 </html>
 ```
 ```
-<a href="http://tw.youtube.com"> 
-   Youtube!台灣
+<a href="https://www.youtube.com/channel/UCVTFQSZfXsRkpWyUc05YTxQ"> 
+   陳鍾誠的Youtube
 </a>
 <p>For所有ㄟ菜鳥</p>
 ```
