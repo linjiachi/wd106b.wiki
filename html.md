@@ -3,7 +3,7 @@
 ## Basic
 
 2018/3/2
-```
+```html
 <!DOCTYPE html>
 <html>
 <head>
