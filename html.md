@@ -35,7 +35,7 @@
 
 ![](http://syntaxxx.com/wp-content/uploads/2014/08/html5-logo-600-580x580.jpg)
 
-## 項目
+## Item
 
 * item1
 * item2
